@@ -1,0 +1,9 @@
+.venv/
+venv/
+.env
+*.pem
+__pycache__/
+node_modules/
+cdk.out/
+*.tfstate
+.DS_Store
